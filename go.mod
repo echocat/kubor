@@ -7,7 +7,7 @@ require (
 	github.com/aokoli/goutils v1.1.1
 	github.com/echocat/slf4g v1.9.1
 	github.com/echocat/slf4g/native v1.9.1
-	github.com/google/gnostic-models v0.7.1
+	github.com/google/gnostic-models v0.7.2
 	github.com/google/uuid v1.6.0
 	github.com/huandu/xstrings v1.6.7
 	github.com/imdario/mergo v0.3.16
