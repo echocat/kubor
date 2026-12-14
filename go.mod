@@ -9,7 +9,7 @@ require (
 	github.com/echocat/slf4g/native v1.9.1
 	github.com/google/gnostic-models v0.7.2
 	github.com/google/uuid v1.6.0
-	github.com/huandu/xstrings v1.6.7
+	github.com/huandu/xstrings v1.6.8
 	github.com/imdario/mergo v0.3.16
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/text v0.44.0
